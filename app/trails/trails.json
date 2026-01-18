@@ -1,0 +1,33 @@
+[
+    {
+      "id": 1,
+      "title": "Falls Lake",
+      "rating": 5,
+      "image": "../assets/images/trail1.png"
+    },
+    {
+      "id": 2,
+      "title": "Cliff Gilker Park",
+      "rating": 4,
+      "image": "https://example.com/cliff-gilker-park.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Burnett Falls",
+      "rating": 4,
+      "image": "https://example.com/example-trail.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Black Tusk",
+      "rating": 4,
+      "image": "https://example.com/example-trail.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Crown Mountain",
+      "rating": 4,
+      "image": "https://example.com/example-trail.jpg"
+    }
+  ]
+  
